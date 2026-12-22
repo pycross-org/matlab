@@ -8,7 +8,7 @@ version = "0.0.0"
 description = "Docs."
 dependencies = [
     # ? Core docs
-    "docutils==0.21.2",
+    "docutils==0.23.1",
     "linkify-it-py==2.0.3",
     "myst-nb==1.1.0",
     "nbformat==5.10.4",
